@@ -1,9 +1,1 @@
-{
-  "name": "MENISCUS OS",
-  "short_name": "MENISCUS",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#F8F6F0",
-  "theme_color": "#1C5450",
-  "description": "A calm personal planning instrument for time, tasks, and commitments."
-}
+{"name":"Meniscus","short_name":"Meniscus","start_url":"./","scope":"./","display":"standalone","background_color":"#24406b","theme_color":"#24406b","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
